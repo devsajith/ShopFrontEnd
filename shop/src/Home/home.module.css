@@ -1,0 +1,75 @@
+/* Wrap this around your form */
+.body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #e3f2fd, #e8f5e9);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* The form itself */
+.form {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Each input group */
+.formGroup {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.input {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.input:focus {
+  border-color: #4caf50;
+  outline: none;
+}
+
+/* Button */
+.button {
+  background-color: #4caf50;
+  color: white;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #43a047;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .form {
+    padding: 20px;
+  }
+
+  .input,
+  .button {
+    font-size: 15px;
+  }
+}

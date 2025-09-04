@@ -1,0 +1,177 @@
+/* Container and Section */
+.container {
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(to right, #e0f7fa, #e8f5e9);
+}
+
+.orderSection {
+  width: 100%;
+  max-width: 900px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+  padding: 24px 20px 32px 20px;
+  margin-bottom: 32px;
+}
+
+.filterRow {
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.input {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1.5px solid #bdbdbd;
+  font-size: 15px;
+  margin-right: 6px;
+}
+
+.orderTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 18px;
+  background: #fafafa;
+}
+.orderTable th, .orderTable td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: left;
+}
+.orderTable th {
+  background: #f1f8e9;
+  font-weight: 600;
+}
+.selectedRow {
+  background-color: #e3f2fd !important;
+}
+
+.finishButton {
+  background-color: #1976d2;
+  color: #fff;
+  padding: 10px 28px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+.finishButton:disabled {
+  background: #bdbdbd;
+  cursor: not-allowed;
+}
+
+/* Modal Styles */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* z-index: 1000; */
+}
+.modal {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+  width: 40%;
+  /* max-width: 480px; */
+  max-height: 90vh;
+  overflow-y: auto;
+}
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+}
+.modalHeader h2 {
+  margin: 0;
+  color: #1976d2;
+  font-size: 1.3rem;
+}
+.closeButton {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #666;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.3s ease;
+}
+.closeButton:hover {
+  background-color: #f5f5f5;
+}
+.modalBody {
+  padding: 20px;
+}
+.modalBody h3 {
+  margin-top: 0;
+  color: #1976d2;
+  font-size: 1.1rem;
+}
+.modalFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 20px;
+  border-top: 1px solid #eee;
+}
+.cancelButton {
+  background-color: #f5f5f5;
+  color: #333;
+  padding: 10px 20px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+.cancelButton:hover {
+  background-color: #e0e0e0;
+}
+.submitButton {
+  background-color: #1976d2;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+.submitButton:hover {
+  background-color: #115293;
+}
+@media (max-width: 600px) {
+  .orderSection, .modal {
+    padding: 10px 2px;
+  }
+  .orderTable th, .orderTable td {
+    padding: 7px 4px;
+    font-size: 13px;
+  }
+  .modalHeader, .modalFooter {
+    padding: 10px;
+  }
+}

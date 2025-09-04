@@ -1,0 +1,109 @@
+/* Container and Section */
+.container {
+  min-height: 100vh;
+  padding: 32px 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(to right, #e0f7fa, #e8f5e9);
+}
+
+.expenseRow {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  padding: 18px 90px 18px 15px;
+  margin-bottom: 18px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.input {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1.5px solid #bdbdbd;
+  font-size: 15px;
+  width: 120px;
+  margin-right: 6px;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.saveButton {
+  background-color: #1976d2;
+  color: #fff;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.saveButton:hover {
+  background-color: #115293;
+}
+
+.addMoreButton {
+  background-color: #43a047;
+  color: #fff;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 10px;
+  transition: background 0.2s;
+}
+.addMoreButton:hover {
+  background-color: #2e7031;
+}
+
+.totalButton {
+  background-color: #ff9800;
+  color: #fff;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 10px;
+  margin-left: 10px;
+  transition: background 0.2s;
+}
+.totalButton:hover {
+  background-color: #e65100;
+}
+
+.summaryBox {
+  background: #fffde7;
+  border: 1.5px solid #ffe082;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(255,193,7,0.07);
+  padding: 22px 18px;
+  margin-top: 24px;
+  max-width: 400px;
+  width: 100%;
+  text-align: left;
+}
+.summaryBox h2 {
+  color: #ff9800;
+  margin-top: 0;
+}
+.simpleExplanation {
+  margin-top: 14px;
+  font-size: 14px;
+  color: #555;
+}
